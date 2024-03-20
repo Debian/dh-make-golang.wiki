@@ -5,7 +5,7 @@
 ### With Go 1.22:
 
 ```console
-$ dh-make-golang estimate example.com/m
+$ dh-make-golang estimate github.com/zaquestion/lab
 go get: 0.00 KiBgo: modules disabled by GO111MODULE=off; see 'go help modules'
 2024/03/20 08:05:48 estimate: go get: exit status 1
 ```
@@ -13,6 +13,7 @@ go get: 0.00 KiBgo: modules disabled by GO111MODULE=off; see 'go help modules'
 ### With Go 1.21 and lower
 
 ```console
+$ dh-make-golang estimate github.com/zaquestion/lab
 package github.com/zaquestion/lab: use of internal package github.com/carapace-sh/carapace/internal/cache not allowed
 package github.com/zaquestion/lab: use of internal package github.com/carapace-sh/carapace/internal/common not allowed
 package github.com/zaquestion/lab: use of internal package github.com/carapace-sh/carapace/internal/config not allowed
